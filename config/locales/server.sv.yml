@@ -5,3 +5,19 @@
 # https://translate.discourse.org/
 
 sv:
+  site_settings:
+    errors:
+      newsletter_integration_listmonk_url_invalid: "Ange en HTTP- eller HTTPS-URL med ett värdnamn och utan inloggningsuppgifter, frågesträng eller fragment."
+    discourse_newsletter_integration_enabled: "Aktivera insticksmodulen för integration med nyhetsbrev."
+    discourse_newsletter_integration_provider: "Nyhetsbrevstjänst som ska synkroniseras med Discourse."
+    discourse_newsletter_integration_listmonk_url: "Bas-URL för din listmonk-installation, t.ex. `https://listmonk.example.com`."
+    discourse_newsletter_integration_listmonk_api_username: "API-användarnamn för listmonk."
+    discourse_newsletter_integration_listmonk_api_token: "API-åtkomsttoken för listmonk."
+    discourse_newsletter_integration_listmonk_list_id: "Numeriskt ID för listmonk-listan som ska synkroniseras med Discourse."
+    discourse_newsletter_integration_listmonk_preconfirm_subscriptions: "Markera prenumerationer som skapas via Discourse som bekräftade i listmonk. Avmarkera för att använda listmonks dubbla e-postbekräftelse."
+    discourse_newsletter_integration_mailchimp_api_key: "API-nyckel för ditt Mailchimp-konto."
+    discourse_newsletter_integration_mailchimp_list_id: "ID för den Mailchimp-målgrupp som ska synkroniseras med Discourse."
+    discourse_newsletter_integration_mailchimp_server_prefix: "Underdelen av URL:en som visas när du loggar in på Mailchimp, t.ex. `us14` eller `us19`."
+  rate_limiter:
+    by_type:
+      newsletter_integration_change_subscription: "Du har ändrat din nyhetsbrevsprenumeration för många gånger. Vänta %{time_left} innan du försöker igen."
