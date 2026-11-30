@@ -5,3 +5,17 @@
 # https://translate.discourse.org/
 
 sv:
+  js:
+    discourse_newsletter_integration:
+      banner:
+        heading: "Prenumerera på vårt nyhetsbrev!"
+        subscribe: "Prenumerera"
+        manage_preferences: "Hantera inställningar"
+        description: |
+          Håll dig uppdaterad om de senaste nyheterna, uppdateringarna och diskussionerna genom att prenumerera på vårt nyhetsbrev.
+        thank_you: "Tack! Du prenumererar nu på vårt nyhetsbrev!"
+        added_to_newsletter: |
+          Om du ändrar dig kan du när som helst ändra din prenumeration under <a href='%{preferencesUrl}'>e-postinställningar</a>.
+      preferences:
+        section_head: "Nyhetsbrev"
+        checkbox_description: "Prenumerera på nyhetsbrevet"
