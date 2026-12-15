@@ -6,7 +6,15 @@
 
 pt_BR:
   site_settings:
+    errors:
+      newsletter_integration_listmonk_url_invalid: "Digite uma URL HTTP ou HTTPS com um nome de host, sem credenciais, string de consulta ou fragmento."
     discourse_newsletter_integration_enabled: "Ative o plugin da integração com o boletim informativo."
+    discourse_newsletter_integration_provider: "Provedor de newsletter a ser sincronizado com o Discourse."
+    discourse_newsletter_integration_listmonk_url: "URL base da sua instância do listmonk, por exemplo, `https://listmonk.example.com`."
+    discourse_newsletter_integration_listmonk_api_username: "Nome de usuário da API do listmonk."
+    discourse_newsletter_integration_listmonk_api_token: "Token da API do listmonk."
+    discourse_newsletter_integration_listmonk_list_id: "ID numérico da lista do listmonk a ser sincronizada com o Discourse."
+    discourse_newsletter_integration_listmonk_preconfirm_subscriptions: "Marcar as inscrições criadas pelo Discourse como confirmadas no listmonk. Desative esta opção para usar o double opt-in do listmonk."
     discourse_newsletter_integration_mailchimp_api_key: "Chave de API para sua conta do Mailchimp"
     discourse_newsletter_integration_mailchimp_list_id: "A ID do público do Mailchimp que você quer sincronizar com o Discourse."
     discourse_newsletter_integration_mailchimp_server_prefix: "A parte do subdomínio da URL mostrada ao fazer login na sua conta do Mailchimp, por exemplo: \"us14\" e \"us19\"."
