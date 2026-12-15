@@ -6,7 +6,15 @@
 
 ru:
   site_settings:
+    errors:
+      newsletter_integration_listmonk_url_invalid: "Введите URL-адрес HTTP или HTTPS с именем хоста, без учётных данных, строки запроса и фрагмента."
     discourse_newsletter_integration_enabled: "Включить плагин интеграции рассылки."
+    discourse_newsletter_integration_provider: "Поставщик рассылки для синхронизации с Discourse."
+    discourse_newsletter_integration_listmonk_url: "Базовый URL-адрес экземпляра listmonk, например `https://listmonk.example.com`."
+    discourse_newsletter_integration_listmonk_api_username: "Имя пользователя API для listmonk."
+    discourse_newsletter_integration_listmonk_api_token: "Токен API для listmonk."
+    discourse_newsletter_integration_listmonk_list_id: "Числовой ID списка listmonk для синхронизации с Discourse."
+    discourse_newsletter_integration_listmonk_preconfirm_subscriptions: "Отмечать подписки, созданные из Discourse, как подтверждённые в listmonk. Отключите, чтобы использовать двойное подтверждение подписки (double opt-in) в listmonk."
     discourse_newsletter_integration_mailchimp_api_key: "Ключ API для аккаунта Mailchimp."
     discourse_newsletter_integration_mailchimp_list_id: "Идентификатор аудитории Mailchimp для синхронизации с Discourse."
     discourse_newsletter_integration_mailchimp_server_prefix: "Поддоменная часть URL-адреса, которая отображается при входе в аккаунт Mailchimp, например `us14` или `us19`."
