@@ -11,10 +11,10 @@ module NewsletterIntegration
       def request(verb:, path:, body: "")
         uri = URI("#{origin}#{path}")
 
-        http = Net::HTTP.new(uri.host, uri.port)
+        http = FinalDestination::HTTP.new(uri.host, uri.port)
         http.use_ssl = true
 
-        request = Net::HTTP.const_get(verb.capitalize).new(uri.request_uri)
+        request = FinalDestination::HTTP.const_get(verb.capitalize).new(uri.request_uri)
         request["Authorization"] = "Basic #{@api_key}"
         request["Content-Type"] = "application/json"
         request.body = body

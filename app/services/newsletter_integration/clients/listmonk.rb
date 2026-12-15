@@ -24,7 +24,7 @@ module NewsletterIntegration
         http.open_timeout = OPEN_TIMEOUT
         http.read_timeout = READ_TIMEOUT
 
-        request = Net::HTTP.const_get(verb.to_s.capitalize).new(uri.request_uri)
+        request = FinalDestination::HTTP.const_get(verb.to_s.capitalize).new(uri.request_uri)
         request.basic_auth(@api_username, @api_token)
         request["Content-Type"] = "application/json"
         request.body = body.to_json if body
